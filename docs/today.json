@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-10T23:22:15.246202+05:30",
+  "generated_at": "2026-12-12T00:39:58.155151+05:30",
   "source": "Devi Jewellers, Colombo",
   "source_url": "https://devijewellers.lk/gold-rate/",
   "retrieved_via": "https://lankarates.com/gold-rates",
-  "price_date": "2026-12-10",
+  "price_date": "2026-12-11",
   "currency": "LKR",
   "type": "devi_published_reference_not_elegance_retail_quote",
   "prices": {
     "24k": {
-      "per_gram": 43500.0,
-      "per_8g": 348000.0
+      "per_gram": 43125.0,
+      "per_8g": 345000.0
     },
     "22k": {
-      "per_gram": 40025.0,
-      "per_8g": 320200.0
+      "per_gram": 39675.0,
+      "per_8g": 317400.0
     }
   }
 }
